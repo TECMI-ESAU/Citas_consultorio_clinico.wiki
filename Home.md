@@ -4,6 +4,6 @@ Bienvenido a la documentación del proyecto.
 
 ## Secciones
 
-- [Acerca de](Acerca-de)
+- [Acerca-de](Acerca-de)
 - [Proyecto](Proyecto)
 - [Guías](Guias)
